@@ -7,7 +7,7 @@ and that key metrics can be calculated using the data.
 
 # Project files:
 
-View [Business_case] [https://github.com/TeNur/Data_modelling_business_case/blob/b5b1ba62327003abb433b08495e28247355dc399/Business_case_brief]
+View [Business Case] here (https://github.com/TeNur/Data_modelling_business_case.md/blob/main/Business_case_brief)
 
 
 
