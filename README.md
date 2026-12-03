@@ -9,7 +9,7 @@ and that key metrics can be calculated using the data.
 
 Case description (https://github.com/TeNur/Data_modelling_business_case.md/blob/main/brief)
 
-OLTP model 
+OLTP model (https://github.com/TeNur/Data_modelling_business_case.md/blob/main/OLTP_model_Lumo_yoga.png)
 
 OLAP model
 
