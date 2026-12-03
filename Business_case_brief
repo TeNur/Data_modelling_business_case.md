@@ -1,0 +1,74 @@
+--This business case is fictional and has been created by AI--
+
+The business
+
+Lumo Yoga is a small, independent yoga studio in Helsinki. It has one practice room and offers group classes seven days a week, from early morning to evening. 
+The owner, Aino, started the studio three years ago. 
+It has grown to around 400 registered customers and 8 instructors, and she now wants to run the business on data rather than gut feeling.
+
+How the business works
+
+Customers register once, either online or at the front desk. The studio stores their name, email, phone number, 
+date of birth, the date they registered, and their membership level. There are two levels. Standard customers pay full price. 
+Premium customers pay a monthly fee and get 30% off every class. A customer can switch between levels, but the studio only needs to know their current level.
+Instructors are freelancers. The studio records their name, email, the date they started teaching at Lumo, and their hourly fee.
+Class types form the studio's catalogue, for example Hatha Basics, Power Vinyasa, Yin & Restore and Hot Yoga. Each class type has a name, a difficulty level (beginner, intermediate or advanced), a standard duration in minutes, and a standard list price.
+Scheduled classes are specific occurrences of a class type, such as "Power Vinyasa, Tuesday 11 Nov 2026 at 18:00." Each scheduled class has one instructor, a start date and time, and a maximum capacity. Capacity is usually 20, but some classes are capped lower. A scheduled class can be cancelled by the studio, for example if an instructor is sick.
+Bookings link a customer to a scheduled class. When a customer books, the system records when the booking was made and the price actually charged, after any Premium discount. Each booking has a status:
+
+Booked: the default.
+
+Attended: the customer was checked in at the door.
+
+No-show: the customer did not arrive. They are still charged.
+
+Cancelled: the customer cancelled. If they cancel at least 12 hours before the class, they get a full refund and the charged amount becomes 0. If they cancel later than that, they are still charged.
+
+A customer can book a given scheduled class only once.
+
+
+What Aino wants to know
+
+Demand and capacity. 
+Which classes fill up and which run half empty? 
+Are there time slots (weekday and hour) where she should add or remove classes?
+
+Revenue. 
+
+How much money does the studio make per month? Which class types and which instructors bring in the most revenue?
+Customer behaviour. How many customers are active each month? 
+Are new customers coming back after their first class? 
+Do Premium customers attend more often than Standard customers?
+
+Reliability. 
+
+How common are no-shows and late cancellations? 
+Are they concentrated in particular classes, time slots or customer groups?
+
+Instructor performance. Which instructors have the fullest classes, the most loyal returning customers, and the best revenue compared to what they cost?
+
+Metrics to deliver
+
+Gross revenue: Sum of the price charged on all bookings that are not refunded, by day, month, class type, instructor and membership level
+
+Fill rate: Bookings that were not cancelled ÷ capacity, per scheduled class, averaged by class type, instructor, weekday or hour
+
+Attendance rate: Attended ÷ bookings that were not cancelled
+
+No-show rate:	No-shows ÷ bookings that were not cancelled
+
+Late cancellation rate:	Cancellations made less than 12 hours before class start ÷ all bookings
+
+Active customers: Distinct customers with at least one attended class in the month
+
+New customers: Customers whose first attended class falls in the month
+
+30-day return rate: Share of new customers who attend a second class within 30 days of their first
+
+Average classes per active customer: Attended bookings ÷ active customers, per month, split by membership level
+
+Booking lead time:	Average hours between when a booking was made and when the class starts
+
+Instructor margin: Revenue from the instructor's classes − (hourly fee × hours taught)
+
+Studio-cancelled classes:	Number and share of scheduled classes the studio cancelled, by instructor and month
